@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Thomas\\Documents\\CPSC317\\Dictionary\\lib\\junit-platform-console-standalone-1.14.2.jar"
+    ],
+    "java.project.sourcePaths": [
+        "src",
+        "test"
+    ]
+}
